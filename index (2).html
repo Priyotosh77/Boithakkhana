@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#241a14">
+<meta name="description" content="Boithakkhana Café, Madhyamgram — tea, coffee, delicious bites and a little food, a lot of adda.">
+<title>Boithakkhana Café | A Little Food, A Lot of Adda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#241a14;--cream:#f7f1e7;--paper:#fffaf2;--olive:#65704a;--gold:#bd945c;--muted:#766b60;--line:#e6dccd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(36,26,20,.96);backdrop-filter:blur(12px);color:#fff8ed;border-bottom:1px solid rgba(255,255,255,.12)}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:inline-flex;flex-direction:column;align-items:flex-start;font-family:"Berkshire Swash",cursive;font-size:29px;letter-spacing:.3px;line-height:1;position:relative;padding-top:14px}
+.brand-cup{position:absolute;top:-2px;left:50%;transform:translateX(-10%);width:28px;height:20px;color:#d8b98a}
+.brand small{display:block;font:600 9px "DM Sans",sans-serif;letter-spacing:2.4px;color:#d4b98f;margin-top:6px;text-transform:uppercase}
+.navlinks{display:flex;gap:27px;align-items:center;font-size:13px}.navlinks a{opacity:.88}.navlinks a:hover{color:#e3c18d}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:3px;background:var(--gold);color:#21170f;font-weight:700;font-size:12px;letter-spacing:.6px;text-transform:uppercase}.menu-toggle{display:none;background:none;border:1px solid #75675c;color:white;border-radius:3px;padding:8px 11px}
+.hero{min-height:620px;display:grid;grid-template-columns:1.02fr .98fr;background:#241a14;color:#fff8ed;overflow:hidden}.hero-copy{padding:100px max(40px,calc((100vw - 1160px)/2)) 90px max(40px,calc((100vw - 1160px)/2));padding-right:48px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.eyebrow{color:#c7a675;text-transform:uppercase;letter-spacing:3px;font-size:10px;font-weight:700}.hero h1{font:400 clamp(48px,6vw,78px)/1.08 "Berkshire Swash",cursive;margin:22px 0}.hero h1 em{color:#d8b98a;font-style:normal}.hero p{max-width:440px;color:#d9cec1;font-size:16px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn-outline{border:1px solid #b8a18a;padding:11px 18px;text-transform:uppercase;letter-spacing:.6px;font-size:12px;font-weight:700}
+.hero-media{position:relative;min-height:620px;overflow:hidden;background:#1c140f}
+.hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(36,26,20,.38) 0%,rgba(22,15,10,.08) 40%,rgba(22,15,10,.18) 100%);pointer-events:none}
+.intro{padding:82px 0;text-align:center}.intro h2,.section-title{font:400 clamp(34px,4vw,48px)/1.18 "Berkshire Swash",cursive;margin:12px 0 16px}.intro p{max-width:680px;margin:0 auto;color:var(--muted)}.ornament{color:var(--gold);font-size:21px;letter-spacing:8px}
+.feature-strip{display:grid;grid-template-columns:repeat(3,1fr);background:var(--paper);border:1px solid var(--line);margin:0 auto 85px}.feature{padding:27px;text-align:center;border-right:1px solid var(--line)}.feature:last-child{border:0}.feature b{display:block;font:400 23px "Berkshire Swash",cursive}.feature span{font-size:12px;color:var(--muted)}
+section.content{padding:78px 0}.dark{background:#292018;color:#fff8ed}.section-head{text-align:center;margin-bottom:38px}.section-head p{color:var(--muted);margin:0}.dark .section-head p{color:#c7b9aa}.menu-tabs{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:0 auto 30px}.tab{border:1px solid #b9aa98;background:transparent;padding:9px 15px;border-radius:30px;font:600 11px "DM Sans";color:inherit;cursor:pointer}.tab.active,.tab:hover{background:var(--gold);border-color:var(--gold);color:#21170f}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.menu-card{background:#fffaf2;color:var(--ink);padding:24px;border:1px solid var(--line);min-height:220px}.menu-card h3{font:400 25px "Berkshire Swash",cursive;margin:0 0 6px}.menu-card .desc{font-size:12px;color:var(--muted);margin:0 0 15px}.price-list{list-style:none;margin:0;padding:0}.price-list li{display:flex;justify-content:space-between;gap:15px;padding:7px 0;border-bottom:1px dotted #d9cdbd;font-size:13px}.price-list li:last-child{border:0}.price-list b{white-space:nowrap;color:#72502c}.menu-note{text-align:center;color:#c7b9aa;font-size:11px;margin-top:25px}
+.gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.gallery-card{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.gallery-card img{width:100%;height:320px;object-fit:cover;display:block}
+.gallery-caption{padding:14px 18px;font-size:13px;color:var(--muted)}
+.gallery-caption strong{display:block;font:400 19px "Berkshire Swash",cursive;color:var(--ink);margin-bottom:2px}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.story img{width:100%;height:440px;object-fit:cover}.story p{color:var(--muted)}.story .section-title{margin-top:12px}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:stretch}.visit-card{background:var(--paper);border:1px solid var(--line);padding:35px}.visit-card h3{font:400 29px "Berkshire Swash",cursive;margin:0 0 12px}.visit-card p{color:var(--muted);font-size:14px}.map-frame{min-height:300px;background:#e7dece;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;color:#554538}.map-frame a{text-decoration:underline;font-weight:700}
+footer{background:#1c140f;color:#d9cdbd;padding:35px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot strong{font:400 24px "Berkshire Swash",cursive;color:#fff8ed}
+.float-order{position:fixed;right:20px;bottom:20px;z-index:15;background:#65704a;color:white;padding:13px 18px;border-radius:40px;font-size:12px;font-weight:700;box-shadow:0 8px 25px #0003}
+@media(max-width:800px){.navlinks{display:none;position:absolute;top:82px;left:0;right:0;background:#241a14;padding:20px 25px 25px;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu-toggle{display:block}.nav-cta{display:none}.hero{grid-template-columns:1fr}.hero-copy{padding:76px 28px 65px}.hero-media{min-height:330px}.feature-strip{grid-template-columns:1fr;margin-bottom:55px}.feature{border-right:0;border-bottom:1px solid var(--line)}.menu-grid{grid-template-columns:1fr 1fr}.story,.visit-grid{grid-template-columns:1fr;gap:25px}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-card img{height:240px}.foot{flex-direction:column;text-align:center}}
+@media(max-width:520px){.wrap{width:min(100% - 32px,1160px)}.brand{font-size:24px}.menu-grid{grid-template-columns:1fr}.hero h1{font-size:51px}.intro{padding:60px 0}.content{padding:60px 0!important}.gallery-grid{grid-template-columns:1fr;gap:12px}.gallery-card img{height:220px}.story img{height:300px}.float-order{right:12px;bottom:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home" aria-label="Boithakkhana Café">
+  <svg class="brand-cup" viewBox="0 0 64 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M26 16c0-5 5-6 5-12M36 16c0-4 4-5 4-10"/>
+    <path d="M16 24h30c0 10-6 16-15 16s-15-6-15-16Z"/>
+    <path d="M46 27h4c4 0 4 8-2 8"/>
+    <path d="M14 43h34"/>
+  </svg>
+  Boithakkhana<small>A Little Food | A Lot of Adda</small>
+</a>
+<nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#story">Our Story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Find Us</a></nav>
+<a class="nav-cta" href="#menu">Explore Menu</a><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home">
+<div class="hero-copy"><div class="eyebrow">Your neighbourhood adda corner</div><h1>Good food.<br><em>Great adda.</em></h1><p>A welcoming little café in Madhyamgram for comforting bites, lovely sips and conversations that never feel rushed.</p><div class="hero-actions"><a class="btn" href="#menu">Explore the Menu</a><a class="btn-outline" href="#visit">Visit Boithakkhana</a></div></div>
+<div class="hero-media">
+  <video autoplay muted loop playsinline preload="auto" poster="WhatsApp Image 2026-12-16 at 11.58.58 PM.jpeg" aria-label="Boithakkhana Café ambiance video">
+    <source src="WhatsApp Video 2026-12-16 at 11.58.38 PM.mp4" type="video/mp4">
+    Your browser does not support HTML5 video.
+  </video>
+</div>
+</section>
+<section class="intro wrap"><div class="ornament">✳ &nbsp; ✳ &nbsp; ✳</div><div class="eyebrow">A place to pause, sip & connect</div><h2>A little food, a lot of adda.</h2><p>Inspired by the warmth of a traditional Bengali boithakkhana, we bring people together over tea, coffee and satisfying café favourites. Come as you are. Stay for the adda.</p></section>
+<div class="wrap feature-strip"><div class="feature"><b>Comforting Bites</b><span>Everyday favourites, made to enjoy</span></div><div class="feature"><b>Lovely Sips</b><span>Tea, coffee and refreshing coolers</span></div><div class="feature"><b>Forever Adda</b><span>Good company makes it better</span></div></div>
+<section class="content dark" id="menu"><div class="wrap"><div class="section-head"><div class="eyebrow">Made for your cravings</div><h2 class="section-title">A taste of Boithakkhana</h2><p>Explore some of our café favourites.</p></div>
+<div class="menu-tabs" role="tablist"><button class="tab active" data-filter="all">All</button><button class="tab" data-filter="tea">Tea & Coffee</button><button class="tab" data-filter="special">Special Drinks</button><button class="tab" data-filter="coolers">Coolers</button><button class="tab" data-filter="food">Food Favourites</button></div>
+<div class="menu-grid" id="menuGrid">
+<article class="menu-card" data-category="tea"><h3>Milk Tea</h3><p class="desc">A familiar cup, just the way you like it.</p><ul class="price-list"><li>Classic <b>₹29</b></li><li>Black <b>₹29</b></li><li>Lemon <b>₹39</b></li><li>Masala <b>₹49</b></li><li>Ginger <b>₹49</b></li><li>Darjeeling <b>₹69</b></li></ul></article>
+<article class="menu-card" data-category="tea"><h3>Hot Coffee</h3><p class="desc">Warm, comforting coffee moments.</p><ul class="price-list"><li>Classic <b>₹49</b></li><li>Café Mocha <b>₹69</b></li><li>Caramel <b>₹79</b></li><li>Vanilla <b>₹79</b></li><li>Hazelnut <b>₹89</b></li><li>Chocolate <b>₹89</b></li></ul></article>
+<article class="menu-card" data-category="tea"><h3>Cold Coffee</h3><p class="desc">Cool, creamy and made for slow afternoons.</p><ul class="price-list"><li>Classic <b>₹99</b></li><li>Chocolate <b>₹109</b></li><li>Oreo <b>₹119</b></li><li>Caramel <b>₹119</b></li><li>Coffee Frappe <b>₹119</b></li></ul></article>
+<article class="menu-card" data-category="special"><h3>Special Drinks</h3><p class="desc">Playful sips with a little extra magic.</p><ul class="price-list"><li>Classic Matcha Latte <b>₹149</b></li><li>Iced Strawberry Matcha <b>₹159</b></li><li>Blueberry Matcha <b>₹159</b></li><li>Ube Purple Milk <b>₹159</b></li><li>Ube Latte <b>₹159</b></li><li>Taro / Strawberry / Chocolate Bubble Tea <b>₹179</b></li></ul></article>
+<article class="menu-card" data-category="coolers"><h3>Cold Tea & Mocktails</h3><p class="desc">Refresh and recharge.</p><ul class="price-list"><li>Iced Tea – Lemon <b>₹99</b></li><li>Iced Tea – Peach <b>₹99</b></li><li>Lemon Mint Cooler <b>₹119</b></li><li>Virgin Mojito <b>₹119</b></li></ul></article>
+<article class="menu-card" data-category="food"><h3>Café Favourites</h3><p class="desc">Something delicious for every kind of craving.</p><ul class="price-list"><li>Sandwiches</li><li>Maggi</li><li>Burgers</li><li>Dim Sim</li><li>Pizza & Pasta</li><li>Snacks, Starters, Rolls & Oriental</li></ul></article>
+</div><p class="menu-note">Menu and prices may change. Please check with the café for current availability.</p>
+</div></section>
+<section class="content" id="story"><div class="wrap story"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=85" alt="Cosy café table and seating"><div><div class="eyebrow">The meaning behind our name</div><h2 class="section-title">Rooted in adda.<br>Made for today.</h2><p>In Bengali homes, a <em>boithakkhana</em> is a welcoming room where people gather, talk, laugh and share time. We bring that spirit into a modern neighbourhood café.</p><p>Whether it’s a quick tea break, a catch-up with friends or a little treat after a long day, there’s always room for you here.</p><a class="btn" href="#visit">Come say hello</a></div></div></section>
+<section class="content" id="gallery" style="background:#eee5d8"><div class="wrap"><div class="section-head"><div class="eyebrow">A glimpse of our café life</div><h2 class="section-title">Come for the food.<br>Stay for the adda.</h2><p>Real moments from Boithakkhana Café, Madhyamgram.</p></div>
+<div class="gallery-grid">
+  <figure class="gallery-card" style="margin:0"><img src="WhatsApp Image 2026-12-16 at 11.58.58 PM.jpeg" alt="Boithakkhana Café glowing exterior signage at night"><figcaption class="gallery-caption"><strong>The Façade</strong>Glowing sign framed by florals at dusk.</figcaption></figure>
+  <figure class="gallery-card" style="margin:0"><img src="WhatsApp Image 2026-12-16 at 11.58.59 PM (2).jpeg" alt="Warm evening entrance at Boithakkhana Café"><figcaption class="gallery-caption"><strong>Evening Ambience</strong>Warm lights welcoming you inside.</figcaption></figure>
+  <figure class="gallery-card" style="margin:0"><img src="WhatsApp Image 2026-12-16 at 11.59.00 PM (1).jpeg" alt="Guests enjoying lively adda around the café table"><figcaption class="gallery-caption"><strong>Lively Adda</strong>Good conversations over comforting sips.</figcaption></figure>
+  <figure class="gallery-card" style="margin:0"><img src="WhatsApp Image 2026-12-16 at 11.59.00 PM (2).jpeg" alt="Guests browsing the menu at Boithakkhana Café"><figcaption class="gallery-caption"><strong>Cosy Seating</strong>Comfortable corners to browse and unwind.</figcaption></figure>
+</div>
+</div></section>
+<section class="content" id="visit"><div class="wrap"><div class="section-head"><div class="eyebrow">Your adda corner awaits</div><h2 class="section-title">Find your way to us.</h2><p>We’d love to welcome you at Boithakkhana Café.</p></div><div class="visit-grid"><div class="visit-card"><h3>Boithakkhana Café</h3><p><strong>Shop No. 4, Doltala Road,<br>Fortune City, Madhyamgram,<br>Kolkata – 700132, West Bengal</strong></p><p>Phone / WhatsApp: <strong>ADD YOUR CAFÉ NUMBER</strong><br>Opening hours: <strong>ADD YOUR TIMINGS</strong></p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Boithakkhana+Cafe+Shop+No+4+Doltala+Road+Fortune+City+Madhyamgram+Kolkata+700132">Get Directions</a></div><div class="map-frame"><div><div style="font-size:38px">⌖</div><strong>Boithakkhana Café · Madhyamgram</strong><p>Shop No. 4, Doltala Road, Fortune City</p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Boithakkhana+Cafe+Shop+No+4+Doltala+Road+Fortune+City+Madhyamgram+Kolkata+700132">Open location in Google Maps ↗</a></div></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><strong>Boithakkhana Café</strong><span>A little food, a lot of adda.</span><span>© 2026 Boithakkhana Café · Madhyamgram</span></div></footer>
+<a class="float-order" href="#visit">Visit / Order Info ↗</a>
+<script>
+const toggle=document.getElementById('menuToggle'), nav=document.getElementById('navlinks');
+toggle.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const tabs=document.querySelectorAll('.tab'), cards=document.querySelectorAll('.menu-card');
+tabs.forEach(tab=>tab.addEventListener('click',()=>{tabs.forEach(t=>t.classList.remove('active'));tab.classList.add('active');const f=tab.dataset.filter;cards.forEach(card=>card.style.display=(f==='all'||card.dataset.category===f)?'block':'none')}));
+</script>
+</body></html>
